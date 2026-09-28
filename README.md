@@ -67,14 +67,14 @@ Self-hosted cloud storage inspired by Google Drive.
 
 - Folder hierarchy
 - Secure authentication
-- MinIO object storage
+- Garage object storage
 - PostgreSQL
 - Docker deployment
 - Session management
 
 **Tech Stack**
 
-`Next.js` • `TypeScript` • `PostgreSQL` • `Docker` • `MinIO`
+`Next.js` • `TypeScript` • `PostgreSQL` • `Docker` • `Garage`
 
 ---
 
